@@ -3,13 +3,13 @@ Hey there! I'm Francesco, known as Airscript on the web.
 I’m a passionate Software Engineer who loves sharing happiness through code.
 
 ## About Me
-I’m Head of Technology at [Beelzebub](https://beelzebub.ai), where we use AI to make the internet safer. We build full-stack AI honeypots and autonomous SOC tools that detect, engage, and neutralize threats across web apps, cloud environments, IoT devices, and more, delivering real-time threat intelligence with zero false positives.
+I’m Chief Technology Officer at [Beelzebub](https://beelzebub.ai), where I lead the technical direction of our security ecosystem while staying close to engineering. We build AI-powered deception and autonomous security platforms for cloud, web, IoT, and on-premise environments, with a strong focus on real-world threat intelligence, platform scalability, and security research.
 
-I also work as a freelance software engineer, building CLI/TUI tools, web apps, and infrastructure, while helping others with interview prep, resume reviews, and technical guidance.
+I also work as a freelance software engineer, building CLI/TUI tools, web apps, infrastructure, and developer tooling, while helping others with interview prep, resume reviews, and technical guidance.
 
-Outside of work, I create open-source projects on GitHub, volunteer as a referent for [Plastic Free](https://www.plasticfreeonlus.it/), and support tech communities through collaboration and knowledge sharing.
+Outside of work, I build open-source projects on GitHub, volunteer as a referent for [Plastic Free](https://www.plasticfreeonlus.it/), and support tech communities through collaboration and knowledge sharing.
 
-For freelance support, career advice, or technical guidance, email me and include “dinosaur” in your message.
+For freelance support, career advice, or technical guidance, email me and include "dinosaur" in your message.
 
 ## Latest Projects
 - [Awesome Steam Deck](https://github.com/airscripts/awesome-steam-deck)
