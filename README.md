@@ -7,16 +7,17 @@ I’m Chief Technology Officer at [Beelzebub](https://beelzebub.ai), where I lea
 
 I also work as a freelance software engineer, building CLI/TUI tools, web apps, infrastructure, and developer tooling, while helping others with interview prep, resume reviews, and technical guidance.
 
-Outside of work, I build open-source projects on GitHub, volunteer as a referent for [Plastic Free](https://www.plasticfreeonlus.it/), and support tech communities through collaboration and knowledge sharing.
+Outside of work, I build open-source projects on GitHub such as my biggest to date [Krabb](https://github.com/krabblab/krabb), volunteer as a referent for [Plastic Free](https://www.plasticfreeonlus.it/), and support tech communities through collaboration and knowledge sharing.
 
 For freelance support, career advice, or technical guidance, email me and include "dinosaur" in your message.
 
 ## Latest Projects
+- [Krabb](https://github.com/krabblab/krabb)
 - [Awesome Steam Deck](https://github.com/airscripts/awesome-steam-deck)
 - [Agentskill](https://github.com/airscripts/agentskill)
-- [Gitfleet](https://github.com/airscripts/gitfleet)
-- [Gitclaw](https://github.com/airscripts/gitclaw)
 - [LGTM](https://github.com/airscripts/lgtm)
+- [Gitfleet](https://github.com/airscripts/gitfleet)
+- [Beelzebub](https://github.com/beelzebub-labs/beelzebub)
 
 ## Latest Posts
 - [AI Denialism In 2026 Is Becoming A Software Engineering Risk](https://dev.to/airscript/ai-denialism-in-2026-is-becoming-a-software-engineering-risk-5873)
