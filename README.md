@@ -20,6 +20,7 @@ For freelance support, career advice, or technical guidance, email me and includ
 - [Beelzebub](https://github.com/beelzebub-labs/beelzebub)
 
 ## Latest Posts
+- [The Slow Code Your Performance Test Cannot See](https://dev.to/airscript/the-slow-code-your-performance-test-cannot-see-47fi)
 - [AI Denialism In 2026 Is Becoming A Software Engineering Risk](https://dev.to/airscript/ai-denialism-in-2026-is-becoming-a-software-engineering-risk-5873)
 - [Changelogs Should Be Automated, Not Remembered](https://dev.to/airscript/changelogs-should-be-automated-not-remembered-3dbi)
 - [Model Sizing for Coding Agents: Bigger Is Not Always Better](https://dev.to/airscript/model-sizing-for-coding-agents-bigger-is-not-always-better-4m37)
